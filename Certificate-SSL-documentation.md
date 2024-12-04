@@ -1,8 +1,4 @@
-Welcome to the Personal-Utilities wiki!
-
-
-
-# Generar y Verificar Certificados a partir de un Archivo PFX
+# Generar y Verificar Certificados a partir de un Archivo PFX (Comandos OPENSSL)
 
 ## 1. Exportar el Certificado y la Clave Privada del PFX
 El archivo PFX contiene el certificado, la clave privada, y los certificados intermedios. Para extraerlos:
