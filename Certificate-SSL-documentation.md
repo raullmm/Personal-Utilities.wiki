@@ -82,3 +82,6 @@ Puedes validar el archivo resultante con OpenSSL para asegurarte de que no tiene
 openssl x509 -in fullchain.crt -text -noout
 ```
 Esto mostrará detalles sobre el certificado y confirmará que está correctamente formateado.
+
+openssl x509 -noout -modulus -in fullchain.crt | openssl md5
+openssl rsa -noout -modulus -in private.key | openssl md5
